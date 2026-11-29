@@ -1,5 +1,5 @@
 
-name: Generate pastel contribution snake
+name: Generate neon pink contribution snake
 
 on:
   schedule:
@@ -13,15 +13,15 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate pink snake
+      - name: Generate neon pink snake
         uses: Platane/snk@v3
         with:
           github_user_name: abhishiktadutta
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23FF4FA3&color_dots=%23FFF0F6,%23FFD6E7,%23F7A8CB,%23EC78B4,%23C94F91
-            dist/github-contribution-grid-snake.gif?color_snake=%23FF4FA3&color_dots=%23FFF0F6,%23FFD6E7,%23F7A8CB,%23EC78B4,%23C94F91&color_background=%23FFF8FC
+            dist/github-contribution-grid-snake.svg?color_snake=%23FF2DAA&color_dots=%230D0009,%2333001F,%2380004F,%23D60083,%23FF2DAA
+            dist/github-contribution-grid-snake.gif?color_snake=%23FF2DAA&color_dots=%230D0009,%2333001F,%2380004F,%23D60083,%23FF2DAA&color_background=%23090009
 
-      - name: Publish animation
+      - name: Publish neon animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
