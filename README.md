@@ -72,9 +72,11 @@
 
 <div align="center">
 
-## ✧ GITHUB CONTRIBUTIONS ✧
+<h2>♡ MY CONTRIBUTION GARDEN ♡</h2>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishiktadutta&bg_color=090711&color=FF4FCB&line=FF1493&point=FFFFFF&area=true&area_color=80004F&hide_border=true"/>
+<p><i>Growing one commit at a time 🌸</i></p>
+
+</div>
 
 ## ♡ MY CONTRIBUTION SNAKE ♡
 
