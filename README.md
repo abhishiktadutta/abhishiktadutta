@@ -1,77 +1,107 @@
 
 <div align="center">
 
-# ୨୧ HI, I'M ABHISHIKTA! ♡
+<h1>୨୧ ABHISHIKTA DUTTA ୨୧</h1>
 
-**CSE STUDENT | DATA SCIENCE | AI/ML**
+<h3>Computer Science Engineering Student | Data Science Enthusiast</h3>
 
-*just a girl turning coffee, curiosity & ideas into code* 🖤
+<p>
+  <i>Turning curiosity into code, and ideas into intelligent solutions.</i>
+</p>
 
-🎀 Python · Machine Learning · Data Analytics · AI
+<p>
+  🌸 AI/ML &nbsp; • &nbsp; Data Science &nbsp; • &nbsp; Python &nbsp; • &nbsp; Analytics
+</p>
 
 </div>
 
 ---
 
-<h2 align="center">♡ ABOUT ME ♡</h2>
+<div align="center">
 
-- 🎀 Computer Science Engineering student
-- 🌷 Pursuing BS in Data Science from IIT Madras
-- 🖤 Interested in AI, ML, Data Science & Cybersecurity
-- 💗 Building projects and learning something new every day
+## ✧･ﾟ: ABOUT ME :･ﾟ✧
 
-<h2 align="center">♡ MY TECH STACK ♡</h2>
+</div>
+
+- 🎓 B.Tech Computer Science & Engineering student
+- 🌸 Pursuing BS in Data Science from IIT Madras
+- 💻 Exploring Machine Learning, AI and Data Analytics
+- 🖤 Interested in Cybersecurity and intelligent systems
+- ✨ Always learning, experimenting and building
+
+---
 
 <div align="center">
+
+## 🌸 EDUCATION 🌸
+
+</div>
+
+| Institution | Programme |
+|:---|:---|
+| Siliguri Institute of Technology | B.Tech – Computer Science & Engineering |
+| IIT Madras | BS – Data Science |
+
+---
+
+<div align="center">
+
+## ✧ MY PROJECTS ✧
+
+</div>
+
+| Project | Description |
+|:---|:---|
+| Retail Profitability Analytics | Business and sales insights |
+| RainTomorrow | Machine Learning rainfall prediction |
+| Authenticity Validator | Academic document verification |
+| KaizenStat | Python statistical library |
+| MedixPOS | Pharmacy billing and inventory system |
+
+---
+
+<div align="center">
+
+## 🌸 MY TECH STACK 🌸
 
 <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,mysql,git,github,vscode&theme=dark"/>
 
 </div>
 
-<h2 align="center">♡ CONTRIBUTION GRAPH ♡</h2>
+---
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishiktadutta&bg_color=000000&color=FF2DAA&line=FF2DAA&point=FFFFFF&area=true&area_color=7A0048&hide_border=true&custom_title=MY%20CONTRIBUTION%20GRAPH" width="100%"/>
+## ✧ GITHUB CONTRIBUTIONS ✧
 
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishiktadutta&bg_color=090711&color=FF4FCB&line=FF1493&point=FFFFFF&area=true&area_color=80004F&hide_border=true"/>
 
-<h2 align="center">♡ MY CONTRIBUTION SNAKE ♡</h2>
-
-<div align="center">
+## ♡ MY CONTRIBUTION SNAKE ♡
 
 <img src="https://raw.githubusercontent.com/abhishiktadutta/abhishiktadutta/output/github-contribution-grid-snake.gif" width="100%"/>
 
-</div>
+## ✧ GITHUB STATISTICS ✧
 
-<h2 align="center">♡ GITHUB STATISTICS ♡</h2>
+<img src="https://github-readme-stats.vercel.app/api?username=abhishiktadutta&show_icons=true&hide_border=true&bg_color=090711&title_color=FF4FCB&icon_color=FF1493&text_color=FFFFFF"/>
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=abhishiktadutta&show_icons=true&hide_border=true&bg_color=000000&title_color=FF2DAA&icon_color=FF2DAA&text_color=FFFFFF"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishiktadutta&layout=compact&hide_border=true&bg_color=000000&title_color=FF2DAA&text_color=FFFFFF"/>
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishiktadutta&layout=compact&hide_border=true&bg_color=090711&title_color=FF4FCB&text_color=FFFFFF"/>
 
 ---
 
-<h2 align="center">♡ LET'S CONNECT ♡</h2>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/abhishiktadutta">
-<img src="https://img.shields.io/badge/LINKEDIN-FF2DAA?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000"/>
-</a>
+## 🌸 LET'S CONNECT 🌸
 
 <a href="https://github.com/abhishiktadutta">
-<img src="https://img.shields.io/badge/GITHUB-FF2DAA?style=for-the-badge&logo=github&logoColor=white&labelColor=000000"/>
+<img src="https://img.shields.io/badge/GITHUB-FF1493?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
+<a href="https://www.linkedin.com/in/abhishiktadutta">
+<img src="https://img.shields.io/badge/LINKEDIN-FF1493?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-**SEE YOU IN THE NEXT COMMIT ♡**
+<br/>
 
-*stay curious. keep creating.* 🌷
+**さくらのように、美しく成長し続ける。**
+
+*Keep growing, keep creating. ♡*
 
 </div>
